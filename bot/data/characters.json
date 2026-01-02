@@ -1,0 +1,104 @@
+[
+  {
+    "id": "sprinter_comet",
+    "name": "Sprinter Comet",
+    "description": "An explosive sprinter who excels in short races.",
+    "baseStats": {
+      "speed": 120,
+      "stamina": 80,
+      "power": 115,
+      "guts": 90,
+      "wisdom": 95
+    },
+    "growthRates": {
+      "speed": 1.25,
+      "stamina": 0.9,
+      "power": 1.15,
+      "guts": 1.0,
+      "wisdom": 1.0
+    },
+    "softCaps": {
+      "speed": 900,
+      "stamina": 700,
+      "power": 850,
+      "guts": 800,
+      "wisdom": 800
+    },
+    "hardCaps": {
+      "speed": 1200,
+      "stamina": 1000,
+      "power": 1100,
+      "guts": 1000,
+      "wisdom": 1000
+    },
+    "preferredDistances": ["sprint", "mile"]
+  },
+  {
+    "id": "enduro_clover",
+    "name": "Enduro Clover",
+    "description": "A calm long-distance runner with incredible stamina.",
+    "baseStats": {
+      "speed": 95,
+      "stamina": 125,
+      "power": 100,
+      "guts": 115,
+      "wisdom": 90
+    },
+    "growthRates": {
+      "speed": 0.95,
+      "stamina": 1.25,
+      "power": 1.0,
+      "guts": 1.15,
+      "wisdom": 1.0
+    },
+    "softCaps": {
+      "speed": 800,
+      "stamina": 950,
+      "power": 800,
+      "guts": 900,
+      "wisdom": 800
+    },
+    "hardCaps": {
+      "speed": 1100,
+      "stamina": 1300,
+      "power": 1050,
+      "guts": 1150,
+      "wisdom": 1000
+    },
+    "preferredDistances": ["medium", "long"]
+  },
+  {
+    "id": "tactician_veil",
+    "name": "Tactician Veil",
+    "description": "A smart and adaptable racer who shines in medium distances.",
+    "baseStats": {
+      "speed": 105,
+      "stamina": 100,
+      "power": 95,
+      "guts": 100,
+      "wisdom": 120
+    },
+    "growthRates": {
+      "speed": 1.05,
+      "stamina": 1.0,
+      "power": 0.95,
+      "guts": 1.0,
+      "wisdom": 1.25
+    },
+    "softCaps": {
+      "speed": 850,
+      "stamina": 850,
+      "power": 800,
+      "guts": 850,
+      "wisdom": 950
+    },
+    "hardCaps": {
+      "speed": 1150,
+      "stamina": 1150,
+      "power": 1050,
+      "guts": 1100,
+      "wisdom": 1300
+    },
+    "preferredDistances": ["mile", "medium"]
+  }
+]

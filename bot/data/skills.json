@@ -1,0 +1,67 @@
+[
+    {
+        "id": "quick_start",
+        "name": "Quick Start",
+        "tier": "normal",
+        "description": "Small speed bonus and a chance for a strong opening burst in short races.",
+        "statMultipliers": {
+            "speed": 0.05
+        },
+        "raceBonus": {
+            "sprint": 40,
+            "mile": 20
+        },
+        "activationChance": 0.35
+    },
+    {
+        "id": "iron_will",
+        "name": "Iron Will",
+        "tier": "normal",
+        "description": "Improved stamina and guts, especially useful for longer races.",
+        "statMultipliers": {
+            "stamina": 0.08,
+            "guts": 0.06
+        },
+        "raceBonus": {
+            "medium": 25,
+            "long": 45
+        },
+        "activationChance": 0.3
+    },
+    {
+        "id": "middle_distance_specialist",
+        "name": "Middle Distance Specialist",
+        "tier": "rare",
+        "description": "Excels in mile and medium distance races.",
+        "statMultipliers": {
+            "speed": 0.04,
+            "stamina": 0.04,
+            "wisdom": 0.05
+        },
+        "raceBonus": {
+            "mile": 35,
+            "medium": 40
+        },
+        "activationChance": 0.4
+    },
+    {
+        "id": "race_brain",
+        "name": "Race Brain",
+        "tier": "unique",
+        "description": "Exceptional tactical sense that slightly improves overall performance in any race.",
+        "statMultipliers": {
+            "speed": 0.03,
+            "stamina": 0.03,
+            "power": 0.03,
+            "guts": 0.03,
+            "wisdom": 0.06
+        },
+        "raceBonus": {
+            "sprint": 15,
+            "mile": 20,
+            "medium": 25,
+            "long": 25
+        },
+        "activationChance": 0.5
+    }
+]

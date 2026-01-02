@@ -1,0 +1,102 @@
+[
+    {
+        "id": "speed_focus_drill",
+        "type": "training",
+        "targetAction": "train_speed",
+        "probability": 0.25,
+        "conditions": {
+            "minTurn": 2,
+            "maxTurn": 20,
+            "minMotivation": 2
+        },
+        "effects": {
+            "stats": {
+                "speed": 10
+            },
+            "motivationDelta": 1,
+            "skillUnlock": "quick_start"
+        },
+        "flavorText": "A focused sprint drill went perfectly today!"
+    },
+    {
+        "id": "endurance_camp",
+        "type": "training",
+        "targetAction": "train_stamina",
+        "probability": 0.25,
+        "conditions": {
+            "minTurn": 4,
+            "maxTurn": 24,
+            "minMotivation": 2
+        },
+        "effects": {
+            "stats": {
+                "stamina": 12
+            },
+            "fatigueDelta": 5,
+            "skillUnlock": "iron_will"
+        },
+        "flavorText": "A tough endurance camp pushed your Uma to new limits."
+    },
+    {
+        "id": "tactics_seminar",
+        "type": "training",
+        "targetAction": "train_wisdom",
+        "probability": 0.2,
+        "conditions": {
+            "minTurn": 3,
+            "maxTurn": 22,
+            "minMotivation": 3
+        },
+        "effects": {
+            "stats": {
+                "wisdom": 14
+            },
+            "motivationDelta": 1,
+            "skillUnlock": "race_brain"
+        },
+        "flavorText": "Your Uma attended a special tactics seminar and learned a lot."
+    },
+    {
+        "id": "refreshing_break",
+        "type": "training",
+        "targetAction": "rest",
+        "probability": 0.35,
+        "conditions": {
+            "minTurn": 1,
+            "maxTurn": 24,
+            "minFatigue": 30
+        },
+        "effects": {
+            "fatigueDelta": -10,
+            "motivationDelta": 1
+        },
+        "flavorText": "A refreshing break with teammates lifted everyone's spirits."
+    },
+    {
+        "id": "mid_season_story",
+        "type": "story",
+        "probability": 0.15,
+        "conditions": {
+            "minTurn": 8,
+            "maxTurn": 16
+        },
+        "effects": {
+            "motivationDelta": 1
+        },
+        "flavorText": "A mid-season fan event reminded your Uma why she runs."
+    },
+    {
+        "id": "clutch_motivation",
+        "type": "special",
+        "probability": 0.2,
+        "conditions": {
+            "minTurn": 18,
+            "maxTurn": 24,
+            "maxMotivation": 3
+        },
+        "effects": {
+            "motivationDelta": 2
+        },
+        "flavorText": "Right before the big race, something sparked a new fire in her eyes."
+    }
+]
