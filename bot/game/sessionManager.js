@@ -6,6 +6,14 @@ function getPlayer(userId) {
 
 function startNewSession(userId, characterId, options = {}) {
     const maxTurns = options.maxTurns || 24;
+    const current = db.getPlayerByUserId(userId) || {};
+    const startStats = {
+        speed: current.speed || 0,
+        stamina: current.stamina || 0,
+        power: current.power || 0,
+        guts: current.guts || 0,
+        wisdom: current.wisdom || 0,
+    };
     const fields = {
         character_id: characterId,
         motivation: 3,
@@ -13,7 +21,7 @@ function startNewSession(userId, characterId, options = {}) {
         condition: 'normal',
         current_turn: 1,
         max_turns: maxTurns,
-        training_state: JSON.stringify({}),
+        training_state: JSON.stringify({ startStats }),
     };
     db.updatePlayerStat(userId, fields);
     return db.getPlayerByUserId(userId);

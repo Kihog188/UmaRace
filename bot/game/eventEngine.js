@@ -50,7 +50,7 @@ function applyEventEffects(player, baseFields, event, ownedSkills) {
                 ? updates[stat]
                 : (player[stat] || 0);
             updates[stat] = prev + delta;
-            messages.push(`+${delta} ${stat}`);
+            messages.push(`${delta > 0 ? '+' : ''}${delta} ${stat}`);
         }
     }
 

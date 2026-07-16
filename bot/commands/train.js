@@ -141,7 +141,8 @@ module.exports = {
     embed.addFields(
       { name: 'Lượt', value: `${updatedPlayer.current_turn}/${updatedPlayer.max_turns}`, inline: true },
       { name: 'Tâm trạng', value: `${motivationLabel} (${updatedPlayer.motivation || 3})`, inline: true },
-      { name: 'Mệt mỏi', value: `${updatedPlayer.fatigue || 0}/100`, inline: true }
+      { name: 'Mệt mỏi', value: `${updatedPlayer.fatigue || 0}/100`, inline: true },
+      { name: 'Mục tiêu cự ly', value: distanceLabel, inline: true }
     );
 
     if (usedAi && aiExplanation) {
